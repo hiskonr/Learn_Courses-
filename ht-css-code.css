@@ -1,0 +1,72 @@
+    :root{
+      --bg:#f5f7ff;
+      --card:#fff;
+      --accent:#2b70f6;
+      --muted:#666;
+      --code-bg:#1e1e1e;
+      --code-color:#00ff99;
+      --important:green;
+    }
+    *{box-sizing:border-box}
+    body{
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      background:var(--bg);
+      color:#222;
+      padding:24px;
+      direction:rtl;
+      position: relative;
+    }
+
+    .top-left {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      display: flex;
+      gap: 8px;
+      z-index: 999;
+    }
+    .top-left button {
+      background: white;
+      color: var(--accent);
+      border: 2px solid var(--accent);
+      padding: 8px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: all .18s ease;
+      box-shadow: 0 4px 10px rgba(43,112,246,0.08);
+    }
+    .top-left button:hover {
+      background: var(--accent);
+      color: #fff;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 22px rgba(43,112,246,0.18);
+    }
+
+    header{ text-align:center;margin-bottom:18px }
+    header h1{ color:var(--accent); margin:6px 0; }
+    header p{ color:var(--muted); margin:0 }
+    .code-box{
+      background:var(--card);
+      border-radius:12px;
+      padding:16px;
+      margin:14px 0;
+      box-shadow:0 6px 18px rgba(16,24,40,0.04);
+    }
+    .code-box h2{ margin:0 0 8px; color:var(--accent); font-size:18px; }
+    .meta{ font-size:14px; color:var(--muted); margin:6px 0; }
+    .meta b{ color:#000; }
+    .importance{ color:var(--important); font-weight:700 }
+    .example{ margin-top:10px; background:#f3f6ff; padding:10px; border-radius:8px }
+    pre{ background:var(--code-bg); color:var(--code-color); padding:10px; border-radius:8px; overflow:auto; direction:ltr; text-align:left; font-family: monospace; font-size:13px; }
+    .deprecated{ background:#fff3f3; border-left:4px solid #f39; padding:8px; border-radius:6px; color:#a00 }
+    .grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:14px }
+    footer{ text-align:center; color:var(--muted); margin-top:20px; }
+
+    @media (max-width:520px){
+      .top-left{
+        position: static;
+        margin-bottom: 12px;
+      }
+      body { padding: 14px; }
+    }

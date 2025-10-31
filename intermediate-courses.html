@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>تعليم اساسيات Front-end</title>
+    <link rel="stylesheet" href="intermediate-courses.css" />
+  </head>
+  <body>
+    <div class="header-icons">
+      <span id="theme">☀</span>
+    </div>
+
+    <div class="wave-container">
+      <div class="wave wave1"></div>
+      <div class="wave wave2"></div>
+    </div>
+
+    <div class="buttons-container">
+      <button class="page-btn" onclick="openPage('intermediate-courses.html')">
+        FRONT-END
+      </button>
+      <button class="page-btn" onclick="openPage('back-end.html')">
+        BACK-END
+      </button>
+      <button class="page-btn" onclick="openPage('database.html')">
+        DATABASE
+      </button>
+      <button class="page-btn" onclick="openPage('apls.html')">APLS</button>
+      <button class="page-btn" onclick="openPage('devops_deployment.html')">
+        DEVOPS / DEPLOYMENT
+      </button>
+      <button class="page-btn" onclick="openPage('optional-extras.html')">
+        OPTIONAL EXTRAS
+      </button>
+    </div>
+
+    <section class="video-section">
+      <div class="video-card">
+        <div
+          class="video-thumbnail"
+          data-embed-url="https://www.youtube.com/embed/ROjN0bSKwIc"
+          style="
+            background-image: url('https://img.youtube.com/vi/ROjN0bSKwIc/hqdefault.jpg');
+          "
+        >
+          <div class="play-button"></div>
+        </div>
+        <button class="fullscreen-btn" onclick="toggleFullScreen(event, this)">
+          ⛶
+        </button>
+      </div>
+
+      <div class="video-card">
+        <div
+          class="video-thumbnail"
+          data-embed-url="https://www.youtube.com/embed/jgfq8OybWZQ"
+          style="
+            background-image: url('https://img.youtube.com/vi/jgfq8OybWZQ/hqdefault.jpg');
+          "
+        >
+          <div class="play-button"></div>
+        </div>
+        <button class="fullscreen-btn" onclick="toggleFullScreen(event, this)">
+          ⛶
+        </button>
+      </div>
+
+      <div class="video-card">
+        <div
+          class="video-thumbnail"
+          data-embed-url="https://www.youtube.com/embed/CeUivh_Kqg4"
+          style="
+            background-image: url('https://img.youtube.com/vi/CeUivh_Kqg4/hqdefault.jpg');
+          "
+        >
+          <div class="play-button"></div>
+        </div>
+        <button class="fullscreen-btn" onclick="toggleFullScreen(event, this)">
+          ⛶
+        </button>
+      </div>
+    </section>
+
+    <section class="video-section">
+      <div class="video-card">
+        <div
+          class="video-thumbnail"
+          data-embed-url="https://www.youtube.com/embed/sw8aKmwbGh0"
+          style="
+            background-image: url('https://img.youtube.com/vi/sw8aKmwbGh0/hqdefault.jpg');
+          "
+        >
+          <div class="play-button"></div>
+        </div>
+        <button class="fullscreen-btn" onclick="toggleFullScreen(event, this)">
+          ⛶
+        </button>
+      </div>
+
+      <div class="video-card">
+        <div
+          class="video-thumbnail"
+          data-embed-url="https://www.youtube.com/embed/Tef1e9FiSR0"
+          style="
+            background-image: url('https://img.youtube.com/vi/Tef1e9FiSR0/hqdefault.jpg');
+          "
+        >
+          <div class="play-button"></div>
+        </div>
+        <button class="fullscreen-btn" onclick="toggleFullScreen(event, this)">
+          ⛶
+        </button>
+      </div>
+
+      <div class="video-card">
+        <div
+          class="video-thumbnail"
+          data-embed-url="https://www.youtube.com/embed/9He4UBLyk8Y"
+          style="
+            background-image: url('https://img.youtube.com/vi/9He4UBLyk8Y/hqdefault.jpg');
+          "
+        >
+          <div class="play-button"></div>
+        </div>
+        <button class="fullscreen-btn" onclick="toggleFullScreen(event, this)">
+          ⛶
+        </button>
+      </div>
+    </section>
+
+    <section class="video-section">
+      <div class="video-card">
+        <div
+          class="video-thumbnail"
+          data-embed-url="https://www.youtube.com/embed/MsnQ5uepIaE"
+          style="
+            background-image: url('https://img.youtube.com/vi/MsnQ5uepIaE/hqdefault.jpg');
+          "
+        >
+          <div class="play-button"></div>
+        </div>
+        <button class="fullscreen-btn" onclick="toggleFullScreen(event, this)">
+          ⛶
+        </button>
+      </div>
+
+      <div class="video-card">
+        <div
+          class="video-thumbnail"
+          data-embed-url="https://www.youtube.com/embed/zJSY8tbf_ys"
+          style="
+            background-image: url('https://img.youtube.com/vi/zJSY8tbf_ys/hqdefault.jpg');
+          "
+        >
+          <div class="play-button"></div>
+        </div>
+        <button class="fullscreen-btn" onclick="toggleFullScreen(event, this)">
+          ⛶
+        </button>
+      </div>
+
+      <div class="video-card">
+        <div
+          class="video-thumbnail"
+          data-embed-url="https://www.youtube.com/embed/gjdBWv0zGb8"
+          style="
+            background-image: url('https://img.youtube.com/vi/gjdBWv0zGb8/hqdefault.jpg');
+          "
+        >
+          <div class="play-button"></div>
+        </div>
+        <button class="fullscreen-btn" onclick="toggleFullScreen(event, this)">
+          ⛶
+        </button>
+      </div>
+    </section>
+
+    <section class="video-section">
+      <div class="video-card">
+        <div
+          class="video-thumbnail"
+          data-embed-url="https://www.youtube.com/embed/7dSJubxFWv0"
+          style="
+            background-image: url('https://img.youtube.com/vi/7dSJubxFWv0/hqdefault.jpg');
+          "
+        >
+          <div class="play-button"></div>
+        </div>
+        <button class="fullscreen-btn" onclick="toggleFullScreen(event, this)">
+          ⛶
+        </button>
+      </div>
+
+      <div class="video-card">
+        <div
+          class="video-thumbnail"
+          data-embed-url="https://www.youtube.com/embed/jgfq8OybWZQ"
+          style="
+            background-image: url('https://img.youtube.com/vi/jgfq8OybWZQ/hqdefault.jpg');
+          "
+        >
+          <div class="play-button"></div>
+        </div>
+        <button class="fullscreen-btn" onclick="toggleFullScreen(event, this)">
+          ⛶
+        </button>
+      </div>
+
+      <div class="video-card">
+        <div
+          class="video-thumbnail"
+          data-embed-url="https://www.youtube.com/embed/Kl3nOXQjVnQ"
+          style="
+            background-image: url('https://img.youtube.com/vi/Kl3nOXQjVnQ/hqdefault.jpg');
+          "
+        >
+          <div class="play-button"></div>
+        </div>
+        <button class="fullscreen-btn" onclick="toggleFullScreen(event, this)">
+          ⛶
+        </button>
+      </div>
+    </section>
+
+    <section class="video-section">
+      <div class="video-card">
+        <div
+          class="video-thumbnail"
+          data-embed-url="https://www.youtube.com/embed/RbxHZwFtRT4"
+          style="
+            background-image: url('https://img.youtube.com/vi/RbxHZwFtRT4/hqdefault.jpg');
+          "
+        >
+          <div class="play-button"></div>
+        </div>
+        <button class="fullscreen-btn" onclick="toggleFullScreen(event, this)">
+          ⛶
+        </button>
+      </div>
+
+      <div class="video-card">
+        <div
+          class="video-thumbnail"
+          data-embed-url="https://www.youtube.com/embed/K-kWkyUVqhg"
+          style="
+            background-image: url('https://img.youtube.com/vi/K-kWkyUVqhg/hqdefault.jpg');
+          "
+        >
+          <div class="play-button"></div>
+        </div>
+        <button class="fullscreen-btn" onclick="toggleFullScreen(event, this)">
+          ⛶
+        </button>
+      </div>
+
+      <div class="video-card">
+        <div
+          class="video-thumbnail"
+          data-embed-url="https://www.youtube.com/embed/Q8NPQ2RgWyg"
+          style="
+            background-image: url('https://img.youtube.com/vi/Q8NPQ2RgWyg/hqdefault.jpg');
+          "
+        >
+          <div class="play-button"></div>
+        </div>
+        <button class="fullscreen-btn" onclick="toggleFullScreen(event, this)">
+          ⛶
+        </button>
+      </div>
+    </section>
+
+    <section class="video-section">
+      <div class="video-card">
+        <div
+          class="video-thumbnail"
+          data-embed-url="https://www.youtube.com/embed/YOqXO2oHU0k"
+          style="
+            background-image: url('https://img.youtube.com/vi/YOqXO2oHU0k/hqdefault.jpg');
+          "
+        >
+          <div class="play-button"></div>
+        </div>
+        <button class="fullscreen-btn" onclick="toggleFullScreen(event, this)">
+          ⛶
+        </button>
+      </div>
+
+      <div class="video-card">
+        <div
+          class="video-thumbnail"
+          data-embed-url="https://www.youtube.com/embed/dMT9E40VomU"
+          style="
+            background-image: url('https://img.youtube.com/vi/dMT9E40VomU/hqdefault.jpg');
+          "
+        >
+          <div class="play-button"></div>
+        </div>
+        <button class="fullscreen-btn" onclick="toggleFullScreen(event, this)">
+          ⛶
+        </button>
+      </div>
+
+      <div class="video-card">
+        <div
+          class="video-thumbnail"
+          data-embed-url="https://www.youtube.com/embed/n9gMNKLry94"
+          style="
+            background-image: url('https://img.youtube.com/vi/n9gMNKLry94/hqdefault.jpg');
+          "
+        >
+          <div class="play-button"></div>
+        </div>
+        <button class="fullscreen-btn" onclick="toggleFullScreen(event, this)">
+          ⛶
+        </button>
+      </div>
+    </section>
+
+    <section class="video-section">
+      <div class="video-card">
+        <div
+          class="video-thumbnail"
+          data-embed-url="https://www.youtube.com/embed/3NApARo8ycQ"
+          style="
+            background-image: url('https://img.youtube.com/vi/3NApARo8ycQ/hqdefault.jpg');
+          "
+        >
+          <div class="play-button"></div>
+        </div>
+        <button class="fullscreen-btn" onclick="toggleFullScreen(event, this)">
+          ⛶
+        </button>
+      </div>
+
+      <div class="video-card">
+        <div
+          class="video-thumbnail"
+          data-embed-url="https://www.youtube.com/embed/kUJPZbUPqro"
+          style="
+            background-image: url('https://img.youtube.com/vi/kUJPZbUPqro/hqdefault.jpg');
+          "
+        >
+          <div class="play-button"></div>
+        </div>
+        <button class="fullscreen-btn" onclick="toggleFullScreen(event, this)">
+          ⛶
+        </button>
+      </div>
+
+      <div class="video-card">
+        <div
+          class="video-thumbnail"
+          data-embed-url="https://www.youtube.com/embed/C91mXHGi-4c"
+          style="
+            background-image: url('https://img.youtube.com/vi/C91mXHGi-4c/hqdefault.jpg');
+          "
+        >
+          <div class="play-button"></div>
+        </div>
+        <button class="fullscreen-btn" onclick="toggleFullScreen(event, this)">
+          ⛶
+        </button>
+      </div>
+    </section>
+
+    <script src="intermediate-courses.js"></script>
+  </body>
+</html>

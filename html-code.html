@@ -1,0 +1,328 @@
+ <!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>الاكواد الاساسية لتعليم الويب سايت</title>
+ <link rel="stylesheet" href="ht-css-code.css" />
+</head>
+<body>
+  <div class="top-left">
+    <button id="btn-css" onclick="openPage('css-code.html')">CSS</button>
+    <button id="btn-java" onclick="openPage('java-code.html')">JAVA</button>
+  </div>
+
+  <header>
+    <h1>اهم الاساسيات HTML - تعليم مبتدئين</h1>
+    <p>كل وسم : الترجمة، الوظيفة، الأهمية، ومثال عملي (مرجع عملي لــ VS Code)</p>
+  </header>
+
+  <div class="grid">
+
+    <div class="code-box">
+      <h2>&lt;details&gt; و &lt;summary&gt;</h2>
+      <p class="meta"><b>الترجمة:</b> تفاصيل / ملخص</p>
+      <p class="meta"><b>الوظيفة:</b> إنشاء عنصر تفاعلي يمكن إخفاء محتواه وإظهاره (مثل سؤال وإجابة).</p>
+      <p class="meta"><b>الأهمية:</b> <span class="importance">مهم للتفاعلية المدمجة (Widgets)</span></p>
+      <div class="example"><b>مثال:</b>
+        <pre>&lt;details&gt;
+  &lt;summary&gt;اضغط لترى التفاصيل&lt;/summary&gt;
+  &lt;p&gt;هذا هو المحتوى الذي يظهر عند الضغط.&lt;/p&gt;
+&lt;/details&gt;</pre>
+      </div>
+    </div>
+    
+    <div class="code-box">
+      <h2>&lt;progress&gt; و &lt;meter&gt; و &lt;output&gt;</h2>
+      <p class="meta"><b>الترجمة:</b> شريط تقدم / قياس قيمة / مخرج حسابي</p>
+      <p class="meta"><b>الوظيفة:</b> عرض شريط لمدى اكتمال مهمة (progress)، أو قياس قيمة ضمن نطاق (meter)، أو نتيجة عملية حسابية (output).</p>
+      <p class="meta"><b>الأهمية:</b> <span class="importance">مهم لعرض حالة البيانات</span></p>
+      <div class="example"><b>مثال:</b>
+        <pre>&lt;p&gt;التقدم: &lt;progress value="70" max="100"&gt;&lt;/progress&gt;&lt;/p&gt;
+
+&lt;p&gt;المساحة المستهلكة:&lt;/p&gt;
+&lt;meter value="0.8" min="0" max="1"&gt;80%&lt;/meter&gt;
+
+&lt;p&gt;النتيجة:&lt;output name="result" for="a b"&gt;0&lt;/output&gt;&lt;/p&gt;</pre>
+      </div>
+    </div>
+    
+    <div class="code-box">
+      <h2>&lt;abbr&gt; ، &lt;cite&gt; ، &lt;dfn&gt; ، &lt;kbd&gt;</h2>
+      <p class="meta"><b>الترجمة:</b> اختصار / اقتباس مصدر / تعريف / مدخل لوحة المفاتيح</p>
+      <p class="meta"><b>الوظيفة:</b> توفير معنى دلالي إضافي لقطع النص الداخلي.</p>
+      <p class="meta"><b>الأهمية:</b> <span class="importance">مهم لتحسين SEO وإمكانية الوصول</span></p>
+      <div class="example"><b>مثال:</b>
+        <pre>&lt;p&gt;نظام &lt;abbr title="HyperText Markup Language"&gt;HTML&lt;/abbr&gt; مهم.&lt;/p&gt;
+
+&lt;p&gt;الكتاب &lt;cite&gt;الأمير الصغير&lt;/cite&gt; رائع.&lt;/p&gt;
+
+&lt;p&gt;اضغط على &lt;kbd&gt;Ctrl + S&lt;/kbd&gt; للحفظ.&lt;/p&gt;</pre>
+      </div>
+    </div>
+    
+    <div class="code-box">
+      <h2>&lt;!DOCTYPE html&gt;</h2>
+      <p class="meta"><b>الترجمة:</b> إعلان نوع المستند</p>
+      <p class="meta"><b>الوظيفة:</b> يخبر المتصفح أن الصفحة تستخدم HTML5.</p>
+      <p class="meta"><b>الأهمية:</b> <span class="importance">أساسي جدًا</span></p>
+      <div class="example"><b>مثال:</b>
+        <pre>&lt;!DOCTYPE html&gt;</pre>
+      </div>
+    </div>
+
+    <div class="code-box">
+      <h2>&lt;html lang="ar" dir="rtl"&gt;</h2>
+      <p class="meta"><b>الترجمة:</b> عنصر الجذر للوثيقة</p>
+      <p class="meta"><b>الوظيفة:</b> يحتوي كل عناصر الصفحة؛ سمات مثل lang و dir تحدد اللغة واتجاه النص.</p>
+      <p class="meta"><b>الأهمية:</b> <span class="importance">أساسي</span></p>
+      <div class="example"><b>مثال:</b>
+        <pre>&lt;html lang="ar" dir="rtl"&gt; ... &lt;/html&gt;</pre>
+      </div>
+    </div>
+
+    <div class="code-box">
+      <h2>&lt;head&gt; و &lt;title&gt; و &lt;meta&gt;</h2>
+      <p class="meta"><b>الترجمة:</b> رأس الصفحة — العنوان والميتا</p>
+      <p class="meta"><b>الوظيفة:</b> يحتوي على معلومات الميتا، عنوان الصفحة، روابط CSS، فونتس، سكربتات تحميل سابق.</p>
+      <p class="meta"><b>الأهمية:</b> <span class="importance">أساسي</span></p>
+      <div class="example"><b>مثال:</b>
+        <pre>&lt;head&gt;
+  &lt;meta charset="utf-8"&gt;
+  &lt;meta name="viewport" content="width=device-width,initial-scale=1"&gt;
+  &lt;title&gt;عنوان الصفحة&lt;/title&gt;
+&lt;/head&gt;</pre>
+      </div>
+    </div>
+
+    <div class="code-box">
+      <h2>&lt;base&gt;</h2>
+      <p class="meta"><b>الترجمة:</b> رابط أساسي</p>
+      <p class="meta"><b>الوظيفة:</b> يحدد عنوان أساسي لجميع الروابط النسبية في الصفحة.</p>
+      <p class="meta"><b>الأهمية:</b> <span class="importance">اختياري</span></p>
+      <div class="example"><b>مثال:</b>
+        <pre>&lt;base href="https://example.com/"&gt;</pre>
+      </div>
+    </div>
+
+    <div class="code-box">
+      <h2>&lt;link rel="stylesheet"&gt; و &lt;style&gt;</h2>
+      <p class="meta"><b>الترجمة:</b> رابط ملف CSS و وسم الأنماط</p>
+      <p class="meta"><b>الوظيفة:</b> ربط ملفات CSS أو كتابة CSS داخل الصفحة.</p>
+      <p class="meta"><b>الأهمية:</b> <span class="importance">مهم</span></p>
+      <div class="example"><b>مثال:</b>
+        <pre>&lt;link rel="stylesheet" href="styles.css"&gt;
+&lt;style&gt; body{background:#fff} &lt;/style&gt;</pre>
+      </div>
+    </div>
+
+    <div class="code-box">
+      <h2>&lt;script&gt; و &lt;noscript&gt;</h2>
+      <p class="meta"><b>الترجمة:</b> سكربت جافاسكربت وبديل عند تعطيل الجافا</p>
+      <p class="meta"><b>الوظيفة:</b> تضمين جافاسكربت داخل الصفحة أو ربط ملف خارجي؛ noscript يظهر محتوى إذا كان JS معطّل.</p>
+      <p class="meta"><b>الأهمية:</b> <span class="importance">أساسي للتفاعلات</span></p>
+      <div class="example"><b>مثال:</b>
+        <pre>&lt;script src="app.js"&gt;&lt;/script&gt;
+&lt;noscript&gt;يرجى تفعيل جافاسكربت&lt;/noscript&gt;</pre>
+      </div>
+    </div>
+
+    <div class="code-box">
+      <h2>&lt;body&gt;</h2>
+      <p class="meta"><b>الترجمة:</b> جسم الصفحة/محتوى</p>
+      <p class="meta"><b>الوظيفة:</b> كل المحتوى المرئي للمستخدم يوضع هنا (نص، صور، فيديو...)</p>
+      <p class="meta"><b>الأهمية:</b> <span class="importance">أساسي</span></p>
+      <div class="example"><b>مثال:</b>
+        <pre>&lt;body&gt;
+  &lt;header&gt;...&lt;/header&gt;
+  &lt;main&gt;...&lt;/main&gt;
+  &lt;footer&gt;...&lt;/footer&gt;
+&lt;/body&gt;</pre>
+      </div>
+    </div>
+
+    <div class="code-box">
+      <h2>&lt;header&gt; ، &lt;nav&gt; ، &lt;main&gt; ، &lt;section&gt; ، &lt;article&gt; ، &lt;aside&gt; ، &lt;footer&gt;</h2>
+      <p class="meta"><b>الترجمة:</b> عناصر بنيوية للصفحة</p>
+      <p class="meta"><b>الوظيفة:</b> تنظيم الهيكل الدلالي (Semantic) للصفحة، مهم لتحسين الوصول وSEO.</p>
+      <p class="meta"><b>الأهمية:</b> <span class="importance">مهم جدًا</span></p>
+      <div class="example"><b>مثال:</b>
+        <pre>&lt;header&gt;&lt;h1&gt;شعاري&lt;/h1&gt;&lt;/header&gt;
+&lt;nav&gt;&lt;ul&gt;&lt;li&gt;روابط&lt;/li&gt;&lt;/ul&gt;&lt;/nav&gt;
+&lt;main&gt;
+  &lt;section&gt;&lt;article&gt;مقال&lt;/article&gt;&lt;/section&gt;
+&lt;/main&gt;
+&lt;aside&gt;شريط جانبي&lt;/aside&gt;
+&lt;footer&gt;حقوق النشر&lt;/footer&gt;</pre>
+      </div>
+    </div>
+
+    <div class="code-box">
+      <h2>&lt;h1&gt; — &lt;h6&gt; ، &lt;p&gt; ، &lt;br&gt; ، &lt;hr&gt;</h2>
+      <p class="meta"><b>الترجمة:</b> عناوين، فقرات، سطر جديد، فاصل</p>
+      <p class="meta"><b>الوظيفة:</b> تنظيم النصوص وعرض فواصل</p>
+      <p class="meta"><b>الأهمية:</b> <span class="importance">أساسي</span></p>
+      <div class="example"><b>مثال:</b>
+        <pre>&lt;h1&gt;عنوان&lt;/h1&gt;
+&lt;p&gt;فقرة...&lt;br&gt;سطر جديد&lt;/p&gt;
+&lt;hr&gt;</pre>
+      </div>
+    </div>
+
+    <div class="code-box">
+      <h2>&lt;strong&gt; ، &lt;em&gt; ، &lt;small&gt; ، &lt;mark&gt; ، &lt;code&gt; ، &lt;pre&gt;</h2>
+      <p class="meta"><b>الترجمة:</b> تأكيد / تأكيد مائل / نص صغير / تمييز / كود / كود مسند</p>
+      <p class="meta"><b>الوظيفة:</b> تنسيق دلالي للنصوص وكتابة الكود.</p>
+      <p class="meta"><b>الأهمية:</b> <span class="importance">مهم</span></p>
+      <div class="example"><b>مثال:</b>
+        <pre>&lt;p&gt;هذا &lt;strong&gt;مهم&lt;/strong&gt; و &lt;em&gt;مائل&lt;/em&gt;.&lt;/p&gt;
+&lt;pre&gt;console.log('hello');&lt;/pre&gt;</pre>
+      </div>
+    </div>
+
+    <div class="code-box">
+      <h2>&lt;a&gt; — الرابط ، &lt;img&gt; — الصورة ، &lt;picture&gt; ، &lt;source&gt;</h2>
+      <p class="meta"><b>الترجمة:</b> ارتباط / صورة / عنصر صورة مرن</p>
+      <p class="meta"><b>الوظيفة:</b> التنقل وربط الموارد وعرض صور متجاوبة.</p>
+      <p class="meta"><b>الأهمية:</b> <span class="importance">أساسي</span></p>
+      <div class="example"><b>مثال:</b>
+        <pre>&lt;a href="https://example.com" target="_blank" rel="noopener"&gt;اذهب&lt;/a&gt;
+
+&lt;img src="photo.jpg" alt="وصف الصورة" width="300"&gt;
+
+&lt;picture&gt;
+  &lt;source media="(min-width:800px)" srcset="large.jpg"&gt;
+  &lt;img src="small.jpg" alt="صورة متجاوبة"&gt;
+&lt;/picture&gt;</pre>
+      </div>
+    </div>
+
+    <div class="code-box">
+      <h2>&lt;figure&gt; &amp; &lt;figcaption&gt; ، &lt;video&gt; ، &lt;audio&gt; ، &lt;track&gt;</h2>
+      <p class="meta"><b>الوظيفة:</b> احتواء وسوم الميديا ووضع وصف/تعليق لها.</p>
+      <p class="meta"><b>الأهمية:</b> <span class="importance">مهم</span></p>
+      <div class="example"><b>مثال:</b>
+        <pre>&lt;figure&gt;
+  &lt;img src="photo.jpg" alt="منظر"&gt;
+  &lt;figcaption&gt;وصف الصورة&lt;/figcaption&gt;
+&lt;/figure&gt;
+
+&lt;video controls width="400"&gt;
+  &lt;source src="video.mp4" type="video/mp4"&gt;
+  &lt;track kind="captions" srclang="ar" src="subs.vtt" label="Arabic"&gt;
+&lt;/video&gt;</pre>
+      </div>
+    </div>
+
+    <div class="code-box">
+      <h2>&lt;ul&gt; ، &lt;ol&gt; ، &lt;li&gt; ، &lt;dl&gt; ، &lt;dt&gt; ، &lt;dd&gt;</h2>
+      <p class="meta"><b>الترجمة:</b> قوائم غير مرتبة / مرتبة / عناصر / قائمة تعريف</p>
+      <p class="meta"><b>الوظيفة:</b> عرض عناصر متسلسلة أو تعريفات.</p>
+      <p class="meta"><b>الأهمية:</b> <span class="importance">مهم</span></p>
+      <div class="example"><b>مثال:</b>
+        <pre>&lt;ul&gt;
+  &lt;li&gt;بند 1&lt;/li&gt;
+  &lt;li&gt;بند 2&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;dl&gt;
+  &lt;dt&gt;HTML&lt;/dt&gt;
+  &lt;dd&gt;لغة ترميز صفحات الويب&lt;/dd&gt;
+&lt;/dl&gt;</pre>
+      </div>
+    </div>
+    
+    <div class="code-box">
+      <h2>&lt;table&gt; ، &lt;tr&gt; ، &lt;th&gt; ، &lt;td&gt; ، &lt;thead&gt; ، &lt;tbody&gt;</h2>
+      <p class="meta"><b>الترجمة:</b> جدول / صف / رأس العمود / بيانات الخلية / رأس الجدول / جسم الجدول</p>
+      <p class="meta"><b>الوظيفة:</b> إنشاء جداول للبيانات المُهيكلة.</p>
+      <p class="meta"><b>الأهمية:</b> <span class="importance">مهم للبيانات</span></p>
+      <div class="example"><b>مثال:</b>
+        <pre>&lt;table&gt;
+  &lt;thead&gt;&lt;tr&gt;&lt;th&gt;المنتج&lt;/th&gt;&lt;th&gt;السعر&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
+  &lt;tbody&gt;
+    &lt;tr&gt;&lt;td&gt;لابتوب&lt;/td&gt;&lt;td&gt;1200$&lt;/td&gt;&lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;</pre>
+      </div>
+    </div>
+    
+    <div class="code-box">
+      <h2>&lt;form&gt; ، &lt;input&gt; ، &lt;label&gt; ، &lt;button&gt; ، &lt;textarea&gt;</h2>
+      <p class="meta"><b>الترجمة:</b> نموذج / حقل إدخال / وسم / زر / مساحة نصية</p>
+      <p class="meta"><b>الوظيفة:</b> جمع بيانات المستخدم (تسجيل دخول، بحث، إرسال...).</p>
+      <p class="meta"><b>الأهمية:</b> <span class="importance">أساسي لأي منصة</span></p>
+      <div class="example"><b>مثال:</b>
+        <pre>&lt;form action="/submit" method="post"&gt;
+  &lt;label for="name"&gt;الاسم:&lt;/label&gt;
+  &lt;input type="text" id="name" name="user_name" required&gt;
+  
+  &lt;label for="msg"&gt;رسالتك:&lt;/label&gt;
+  &lt;textarea id="msg"&gt;&lt;/textarea&gt;
+  
+  &lt;button type="submit"&gt;إرسال&lt;/button&gt;
+&lt;/form&gt;</pre>
+      </div>
+    </div>
+    
+    <div class="code-box">
+      <h2>&lt;select&gt; ، &lt;option&gt; ، &lt;datalist&gt;</h2>
+      <p class="meta"><b>الترجمة:</b> قائمة منسدلة / خيار / قائمة اقتراحات</p>
+      <p class="meta"><b>الوظيفة:</b> السماح للمستخدم بالاختيار من قائمة محددة.</p>
+      <p class="meta"><b>الأهمية:</b> <span class="importance">مهم</span></p>
+      <div class="example"><b>مثال:</b>
+        <pre>&lt;select name="cars" id="cars"&gt;
+  &lt;option value="bmw"&gt;BMW&lt;/option&gt;
+  &lt;option value="audi"&gt;Audi&lt;/option&gt;
+&lt;/select&gt;
+
+&lt;input list="browsers"&gt;
+&lt;datalist id="browsers"&gt;
+  &lt;option value="Chrome"&gt;
+&lt;/datalist&gt;</pre>
+      </div>
+    </div>
+
+    <div class="code-box">
+      <h2>&lt;div&gt; و &lt;span&gt;</h2>
+      <p class="meta"><b>الترجمة:</b> مقسم / امتداد</p>
+      <p class="meta"><b>الوظيفة:</b> حاويات عامة لتقسيم وتجميع العناصر؛ لا تحمل معنى دلالي (غير Semantic). &lt;div&gt; (Block) و &lt;span&gt; (Inline).</p>
+      <p class="meta"><b>الأهمية:</b> <span class="importance">أساسي للتصميم بـ CSS</span></p>
+      <div class="example"><b>مثال:</b>
+        <pre>&lt;div class="container"&gt;
+  هذا نص داخل &lt;span class="highlight"&gt;امتداد&lt;/span&gt;.
+&lt;/div&gt;</pre>
+      </div>
+    </div>
+
+    <div class="code-box">
+      <h2>&lt;iframe&gt;</h2>
+      <p class="meta"><b>الترجمة:</b> إطار داخلي</p>
+      <p class="meta"><b>الوظيفة:</b> تضمين مستند HTML آخر (صفحة أخرى) داخل الصفحة الحالية (مثل خرائط جوجل أو فيديوهات). </p>
+      <p class="meta"><b>الأهمية:</b> <span class="importance">مهم لتضمين المحتوى</span></p>
+      <div class="example"><b>مثال:</b>
+        <pre>&lt;iframe src="https://www.youtube.com/embed/..." 
+  width="560" height="315" title="فيديو"&gt;&lt;/iframe&gt;</pre>
+      </div>
+    </div>
+    
+    <div class="code-box">
+      <h2 class="deprecated">&lt;font&gt; و &lt;center&gt;</h2>
+      <p class="meta"><b>الترجمة:</b> خط / توسيط</p>
+      <p class="meta"><b>الوظيفة:</b> تنسيق النصوص. (مُهمل الآن)</p>
+      <p class="meta">**ملاحظة:** <span class="importance">يجب تجنبها تماماً</span>. يتم التنسيق الآن عبر **CSS** فقط.</p>
+      <div class="example"><b>مثال:</b>
+        <pre class="deprecated">&lt;center&gt;هذا كود قديم&lt;/center&gt;
+&lt;font color="red"&gt;تجنبه!&lt;/font&gt;</pre>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    DEV WEB : MOHAMED SOLDR - 2025
+  </footer>
+
+  <script src="ht-js-code.js"></script>
+</body>
+</html>

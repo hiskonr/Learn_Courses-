@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript أكواد</title>
+ <link rel="stylesheet" href="java-cs-code.css">
+</head>
+<body>
+  <h1>اكواد الاساسية لـ JavaScript</h1>
+
+  <div class="code-box">
+    <h2><span class="tag">المتغيرات (Variables)</span></h2>
+    <p>الترجمة: أماكن لتخزين البيانات.</p>
+    <p>الوظيفة: حفظ القيم مثل الأسماء، الأرقام، النصوص.</p>
+    <p>الأهمية: <span class="important">أساسية جدًا</span></p>
+    <div class="example">
+      <b>مثال:</b>
+      <pre>
+let name = "محمد";
+const age = 25;
+var country = "مصر";
+console.log(name, age, country);
+      </pre>
+    </div>
+  </div>
+
+  <div class="code-box">
+    <h2><span class="tag">أنواع البيانات (Data Types)</span></h2>
+    <p>الأنواع الشائعة: String, Number, Boolean, Array, Object</p>
+    <div class="example">
+      <b>مثال:</b>
+      <pre>
+let text = "Hello";     // String
+let number = 42;        // Number
+let isTrue = true;      // Boolean
+let items = [1, 2, 3];  // Array
+let user = {name: "Ali", age: 30}; // Object
+      </pre>
+    </div>
+  </div>
+
+  <div class="code-box">
+    <h2><span class="tag">الشروط (if / else)</span></h2>
+    <p>الوظيفة: تنفيذ كود معين إذا تحقق شرط معين.</p>
+    <div class="example">
+      <b>مثال:</b>
+      <pre>
+let age = 18;
+if (age >= 18) {
+  console.log("مسموح بالدخول");
+} else {
+  console.log("غير مسموح");
+}
+      </pre>
+    </div>
+  </div>
+
+  <div class="code-box">
+    <h2><span class="tag">الحلقات (Loops)</span></h2>
+    <p>الوظيفة: تكرار تنفيذ الكود أكثر من مرة.</p>
+    <div class="example">
+      <b>مثال:</b>
+      <pre>
+// for loop
+for (let i = 1; i <= 5; i++) {
+  console.log("رقم: " + i);
+}
+
+// while loop
+let count = 0;
+while (count < 3) {
+  console.log("عد: " + count);
+  count++;
+}
+      </pre>
+    </div>
+  </div>
+
+  <div class="code-box">
+    <h2><span class="tag">الدوال (Functions)</span></h2>
+    <p>الوظيفة: تجميع أكواد معينة لتعمل عند الحاجة.</p>
+    <div class="example">
+      <b>مثال:</b>
+      <pre>
+function sayHello(name) {
+  console.log("مرحبًا " + name);
+}
+sayHello("محمد");
+      </pre>
+    </div>
+  </div>
+
+  <div class="code-box">
+    <h2><span class="tag">الأحداث (Events)</span></h2>
+    <p>الوظيفة: تنفيذ أوامر عند حدوث حدث (مثل الضغط على زر).</p>
+    <div class="example">
+      <b>مثال:</b>
+      <pre>
+&lt;button onclick="alert('تم الضغط!')"&gt;اضغط هنا&lt;/button&gt;
+      </pre>
+    </div>
+  </div>
+
+  <div class="code-box">
+    <h2><span class="tag">التعامل مع العناصر (DOM)</span></h2>
+    <p>الوظيفة: تعديل عناصر HTML من خلال JavaScript.</p>
+    <div class="example">
+      <b>مثال:</b>
+      <pre>
+document.getElementById("title").innerText = "تم التعديل!";
+      </pre>
+    </div>
+  </div>
+
+  <div class="code-box">
+    <h2><span class="tag">المصفوفات (Arrays)</span></h2>
+    <p>الوظيفة: تخزين مجموعة من القيم.</p>
+    <div class="example">
+      <b>مثال:</b>
+      <pre>
+let fruits = ["تفاح", "موز", "برتقال"];
+fruits.push("عنب");
+console.log(fruits[0]); // تفاح
+      </pre>
+    </div>
+  </div>
+
+  <div class="code-box">
+    <h2><span class="tag">الكائنات (Objects)</span></h2>
+    <p>الوظيفة: تخزين البيانات في شكل أزواج (مفتاح:قيمة).</p>
+    <div class="example">
+      <b>مثال:</b>
+      <pre>
+let car = {
+  brand: "Toyota",
+  model: "Corolla",
+  year: 2022
+};
+console.log(car.brand);
+      </pre>
+    </div>
+  </div>
+
+  <div class="code-box">
+    <h2><span class="tag">الأسهم (Arrow Functions)</span></h2>
+    <div class="example">
+      <b>مثال:</b>
+      <pre>
+const greet = name => console.log("أهلاً " + name);
+greet("سارة");
+      </pre>
+    </div>
+  </div>
+
+  <div class="code-box">
+    <h2><span class="tag">الجمل الشرطية المختصرة (Ternary Operator)</span></h2>
+    <div class="example">
+      <b>مثال:</b>
+      <pre>
+let age = 20;
+let message = age >= 18 ? "بالغ" : "قاصر";
+console.log(message);
+      </pre>
+    </div>
+  </div>
+
+  <div class="code-box">
+    <h2><span class="tag">التعامل مع الوقت (Date)</span></h2>
+    <div class="example">
+      <b>مثال:</b>
+      <pre>
+let now = new Date();
+console.log(now.toLocaleString());
+      </pre>
+    </div>
+  </div>
+
+  <div class="code-box">
+    <h2><span class="tag">التعامل مع الأرقام (Math)</span></h2>
+    <div class="example">
+      <b>مثال:</b>
+      <pre>
+console.log(Math.random());
+console.log(Math.floor(3.7));
+console.log(Math.max(10, 20, 30));
+      </pre>
+    </div>
+  </div>
+
+  <div class="code-box">
+    <h2><span class="tag">التعامل مع JSON</span></h2>
+    <div class="example">
+      <b>مثال:</b>
+      <pre>
+let person = {name: "Ahmed", age: 25};
+let jsonText = JSON.stringify(person);
+console.log(jsonText);
+let obj = JSON.parse(jsonText);
+console.log(obj.name);
+      </pre>
+    </div>
+  </div>
+
+</body>
+</html>

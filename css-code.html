@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS أكواد شاملة</title>
+  <link rel="stylesheet" href="css-cs-code.css">
+</head>
+<body>
+  <h1>اهم الاساسيات CSS - تعليم مبتدئين</h1>
+
+  <div class="code-box">
+    <h2><span class="tag">display: flex</span> — نظام Flexbox</h2>
+    <p>الترجمة: صندوق مرن.</p>
+    <p>الوظيفة: لترتيب العناصر أفقياً أو عمودياً بسهولة.</p>
+    <p>الأهمية: <span class="important">أساسية جدًا للتصميم الحديث</span></p>
+    <div class="example">
+      <pre>.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}</pre>
+    </div>
+  </div>
+
+  <div class="code-box">
+    <h2><span class="tag">display: grid</span> — نظام الشبكة</h2>
+    <p>الترجمة: شبكة تخطيط.</p>
+    <p>الوظيفة: تنظيم العناصر في صفوف وأعمدة.</p>
+    <p>الأهمية: <span class="important">مهمة جدًا لتصميم الصفحات المعقدة</span></p>
+    <div class="example">
+      <pre>.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}</pre>
+    </div>
+  </div>
+
+  <div class="code-box">
+    <h2><span class="tag">media queries</span> — التصميم المتجاوب</h2>
+    <p>الترجمة: استعلام الوسائط.</p>
+    <p>الوظيفة: جعل الموقع متجاوب مع الجوال والتابلت.</p>
+    <p>الأهمية: <span class="important">ضرورية جدًا</span></p>
+    <div class="example">
+      <pre>@media (max-width: 768px) {
+  body {
+    background-color: lightgray;
+  }
+}</pre>
+    </div>
+  </div>
+
+  <div class="code-box">
+    <h2><span class="tag">:hover</span> — التفاعل مع الماوس</h2>
+    <p>الترجمة: عند مرور الماوس.</p>
+    <p>الوظيفة: لتغيير شكل العنصر لما المؤشر يعدي عليه.</p>
+    <p>الأهمية: <span class="important">جميلة للتفاعل</span></p>
+    <div class="example">
+      <pre>button:hover {
+  background-color: #2b70f6;
+  color: white;
+}</pre>
+    </div>
+  </div>
+
+  <div class="code-box">
+    <h2><span class="tag">transition</span> — الانتقالات السلسة</h2>
+    <p>الترجمة: انتقال تدريجي.</p>
+    <p>الوظيفة: لتنعيم التغييرات عند hover أو تغيير الخصائص.</p>
+    <p>الأهمية: <span class="important">تجميلية مهمة</span></p>
+    <div class="example">
+      <pre>div {
+  transition: all 0.3s ease;
+}</pre>
+    </div>
+  </div>
+
+  <div class="code-box">
+    <h2><span class="tag">transform</span> — التحويلات</h2>
+    <p>الترجمة: تحريك أو تدوير العنصر.</p>
+    <p>الوظيفة: لتدوير، تكبير، أو تحريك العنصر.</p>
+    <p>الأهمية: <span class="important">تجميلية احترافية</span></p>
+    <div class="example">
+      <pre>div:hover {
+  transform: scale(1.2) rotate(10deg);
+}</pre>
+    </div>
+  </div>
+
+  <div class="code-box">
+    <h2><span class="tag">linear-gradient</span> — التدرج اللوني</h2>
+    <p>الترجمة: تدرج بين لونين أو أكثر.</p>
+    <p>الوظيفة: لتزيين الخلفية بألوان متدرجة.</p>
+    <p>الأهمية: <span class="important">جميلة جدًا</span></p>
+    <div class="example">
+      <pre>div {
+  background: linear-gradient(to right, #2b70f6, #00ff99);
+}</pre>
+    </div>
+  </div>
+
+  <div class="code-box">
+    <h2><span class="tag">opacity</span> — الشفافية</h2>
+    <p>الترجمة: مدى شفافية العنصر.</p>
+    <p>الوظيفة: جعل العنصر شبه شفاف أو واضح بالكامل.</p>
+    <p>الأهمية: <span class="important">مؤثر بصري جميل</span></p>
+    <div class="example">
+      <pre>img {
+  opacity: 0.7;
+}</pre>
+    </div>
+  </div>
+
+  <div class="code-box">
+    <h2><span class="tag">overflow</span> — المحتوى الزائد</h2>
+    <p>الترجمة: كيفية التعامل مع النصوص الزائدة.</p>
+    <p>الوظيفة: إخفاء أو إظهار التمرير عند تجاوز المساحة.</p>
+    <p>الأهمية: <span class="important">مهمة في الحاويات</span></p>
+    <div class="example">
+      <pre>div {
+  overflow: auto;
+}</pre>
+    </div>
+  </div>
+
+  <div class="code-box">
+    <h2><span class="tag">cursor</span> — شكل مؤشر الماوس</h2>
+    <p>الترجمة: تغيير شكل المؤشر.</p>
+    <p>الوظيفة: إظهار نوع التفاعل عند المرور على العنصر.</p>
+    <p>الأهمية: <span class="important">تحسين تجربة المستخدم</span></p>
+    <div class="example">
+      <pre>button {
+  cursor: pointer;
+}</pre>
+    </div>
+  </div>
+
+  <div class="code-box">
+    <h2><span class="tag">z-index</span> — طبقات العناصر</h2>
+    <p>الترجمة: ترتيب الطبقات.</p>
+    <p>الوظيفة: لتحديد أي عنصر يظهر فوق الآخر.</p>
+    <p>الأهمية: <span class="important">مهمة جدًا في التنسيق</span></p>
+    <div class="example">
+      <pre>div {
+  position: absolute;
+  z-index: 10;
+}</pre>
+    </div>
+  </div>
+
+  <div class="code-box">
+    <h2><span class="tag">:root & var()</span> — المتغيرات</h2>
+    <p>الترجمة: تعريف قيم متكررة مثل الألوان أو المسافات.</p>
+    <p>الوظيفة: تسهيل تعديل التصميم بسرعة.</p>
+    <p>الأهمية: <span class="important">احترافية جدًا</span></p>
+    <div class="example">
+      <pre>:root {
+  --main-color: #2b70f6;
+}
+h1 {
+  color: var(--main-color);
+}</pre>
+    </div>
+  </div>
+
+  <div class="code-box">
+    <h2><span class="tag">clip-path</span> — قص الأشكال</h2>
+    <p>الترجمة: قص جزء من العنصر بشكل معين.</p>
+    <p>الوظيفة: إنشاء تصاميم مميزة أو أقنعة للعناصر.</p>
+    <p>الأهمية: <span class="important">جميلة في التصميمات الحديثة</span></p>
+    <div class="example">
+      <pre>div {
+  clip-path: circle(50% at 50% 50%);
+}</pre>
+    </div>
+  </div>
+
+</body>
+</html>
